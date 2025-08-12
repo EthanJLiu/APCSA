@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=RepairQuad
+comment1.params=
+comment1.target=void\ run()
+comment2.params=
+comment2.target=void\ repairColumn()
+comment3.params=
+comment3.target=void\ moveToNextColumn()
+comment4.params=
+comment4.target=void\ ascendColumnReplacingMissingBeepers()
+comment5.params=
+comment5.target=void\ checkForBeeper()
+comment6.params=
+comment6.target=void\ descendColumn()
+comment7.params=
+comment7.target=void\ turnAround()
+numComments=8

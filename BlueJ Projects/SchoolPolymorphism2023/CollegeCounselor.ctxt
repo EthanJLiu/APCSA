@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=CollegeCounselor
+comment1.params=initialName
+comment1.target=CollegeCounselor(java.lang.String)
+comment2.params=student
+comment2.target=void\ giveAdvice(Student)
+comment3.params=hours
+comment3.target=void\ doWork(double)
+numComments=4

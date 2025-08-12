@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=SnakeChunk
+comment1.params=xPos\ yPos\ xDirection\ yDirection
+comment1.target=SnakeChunk(int,\ int,\ int,\ int)
+comment10.params=
+comment10.target=void\ changeIsTurning()
+comment2.params=
+comment2.target=void\ move()
+comment3.params=newXDir\ newYDir
+comment3.target=void\ updateDirection(int,\ int)
+comment4.params=
+comment4.target=int\ getXDir()
+comment5.params=
+comment5.target=int\ getYDir()
+comment6.params=
+comment6.target=int\ getX()
+comment7.params=
+comment7.target=int\ getY()
+comment8.params=
+comment8.target=acm.graphics.GRect\ getGChunk()
+comment9.params=
+comment9.target=boolean\ getIsTurning()
+numComments=11

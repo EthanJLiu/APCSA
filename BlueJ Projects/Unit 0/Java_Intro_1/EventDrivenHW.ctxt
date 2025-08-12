@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=EventDrivenHW
+comment1.params=
+comment1.target=void\ run()
+comment2.params=
+comment2.target=void\ setBox()
+comment3.params=
+comment3.target=void\ setChangeColorButton()
+comment4.params=
+comment4.target=void\ changeBoxColor()
+comment5.params=event
+comment5.target=void\ mouseClicked(java.awt.event.MouseEvent)
+numComments=6

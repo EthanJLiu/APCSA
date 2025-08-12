@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=YanaRandomProgram
+comment1.params=
+comment1.target=void\ run()
+comment2.params=gender\ genderColor
+comment2.target=void\ explode(java.lang.String,\ java.awt.Color)
+numComments=3

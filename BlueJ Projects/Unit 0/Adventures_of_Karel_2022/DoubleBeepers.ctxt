@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=DoubleBeepers
+comment1.params=
+comment1.target=void\ run()
+comment2.params=
+comment2.target=void\ moveBackwards()
+comment3.params=
+comment3.target=void\ doubleBeepers()
+comment4.params=
+comment4.target=void\ makePileTwiceAsBigNextDoor()
+comment5.params=
+comment5.target=void\ movePileInFrontBack()
+comment6.params=
+comment6.target=void\ turnAround()
+numComments=7

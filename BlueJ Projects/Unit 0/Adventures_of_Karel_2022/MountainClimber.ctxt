@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=MountainClimber
+comment1.params=
+comment1.target=void\ run()
+comment2.params=
+comment2.target=void\ moveToWall()
+comment3.params=
+comment3.target=void\ scaleMountain()
+comment4.params=
+comment4.target=void\ ascendMountain()
+comment5.params=
+comment5.target=void\ goUpOneStep()
+comment6.params=
+comment6.target=void\ descendMountain()
+comment7.params=
+comment7.target=void\ goDownOneStep()
+comment8.params=
+comment8.target=void\ turnRight()
+numComments=9

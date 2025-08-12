@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=QuadraticFormula
+comment1.params=a\ b\ c
+comment1.target=double\ negQuadFormula(double,\ double,\ double)
+comment2.params=a\ b\ c
+comment2.target=double\ posQuadFormula(double,\ double,\ double)
+comment3.params=
+comment3.target=void\ run()
+numComments=4

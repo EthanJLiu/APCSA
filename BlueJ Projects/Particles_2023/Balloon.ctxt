@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Balloon
+comment1.params=
+comment1.target=Balloon()
+comment2.params=canAdd
+comment2.target=void\ addHelium(boolean)
+comment3.params=
+comment3.target=int\ getHeliumInBalloon()
+comment4.params=
+comment4.target=int\ getBalloonSize()
+numComments=5
